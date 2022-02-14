@@ -1,0 +1,1 @@
+- When importing GLTF models, the textures get copied to the project folder via GLTFLoader but the project does not load them in, so they have to be manually loaded in via UI.
