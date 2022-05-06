@@ -1,7 +1,7 @@
 # Mundus Contribution Guide
 
 ### Getting started
-1. Fork Mundus on [https://github.com/mbrlabs/Mundus](https://github.com/jpooleycodes/Mundus)
+1. Fork Mundus on [https://github.com/jpooleycodes/Mundus](https://github.com/jpooleycodes/Mundus)
 2. Clone your fork
 3. Make changes to your fork
 4. Push changes & open a new pull request
