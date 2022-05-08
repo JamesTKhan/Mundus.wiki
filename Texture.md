@@ -13,3 +13,6 @@ After imported the texture you show it in the asset list.
 
 ![importetd_texture](https://user-images.githubusercontent.com/1684274/167305562-a2c2d2a2-1608-4487-b0a8-f2a7e21c4d12.png)
 
+# Delete texture
+
+TODO
