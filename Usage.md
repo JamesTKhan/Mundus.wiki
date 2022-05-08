@@ -1,5 +1,5 @@
 * [Texture](https://github.com/jpooleycodes/Mundus/wiki/Texture)
-* [Import model](https://github.com/jpooleycodes/Mundus/wiki/Import-model)
+* [Model](https://github.com/jpooleycodes/Mundus/wiki/Model)
 * [Scene](https://github.com/jpooleycodes/Mundus/wiki/Scene)
 * [Terrain](https://github.com/jpooleycodes/Mundus/wiki/Terrain)
 * [Water](https://github.com/jpooleycodes/Mundus/wiki/Water)
