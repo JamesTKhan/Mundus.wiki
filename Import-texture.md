@@ -1,3 +1,1 @@
-# Import texture
-
 TODO
