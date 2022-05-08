@@ -9,7 +9,7 @@ After selected the texture then click to the `IMPORT` button to import.
 
 ![import_texture_dialog](https://user-images.githubusercontent.com/1684274/167305523-ef6b56e0-6ce2-4b16-80dd-6e1a56e9143a.png)
 
-After imported the texture you show it in the asset list.
+After imported the texture you see it in the asset list.
 
 ![importetd_texture](https://user-images.githubusercontent.com/1684274/167305562-a2c2d2a2-1608-4487-b0a8-f2a7e21c4d12.png)
 
