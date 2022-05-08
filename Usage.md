@@ -1,4 +1,4 @@
-* [Import texture](https://github.com/jpooleycodes/Mundus/wiki/Import-texture)
+* [Texture](https://github.com/jpooleycodes/Mundus/wiki/Texture)
 * [Import model](https://github.com/jpooleycodes/Mundus/wiki/Import-model)
 * [Scene](https://github.com/jpooleycodes/Mundus/wiki/Scene)
 * [Terrain](https://github.com/jpooleycodes/Mundus/wiki/Terrain)
