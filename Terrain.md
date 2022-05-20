@@ -36,3 +36,17 @@ If you set these values and click to the ``Generate Perlin noise`` button then i
 
 ![generated_perlin_noise](https://user-images.githubusercontent.com/1684274/167303303-d9fc4e2d-b351-4118-9db8-1940e9585b30.png)
 
+# Change texture
+
+You can change the texture of terrain on the ``Paint`` tab. Right click to the default texture and click to the ``Change texture`` button.
+
+![change_texture](https://user-images.githubusercontent.com/1684274/169590460-8c9ec301-1049-4c48-9764-58351265dc74.png)
+
+Select an already [imported texture](https://github.com/jpooleycodes/Mundus/wiki/Texture#import-texture).
+
+![select_texture](https://user-images.githubusercontent.com/1684274/169591003-e21c084c-4bcf-4040-a3ca-0d72b93fd7f6.png)
+
+After selected the texture the texture of terrain changed.
+
+![changed_texture](https://user-images.githubusercontent.com/1684274/169590749-ca0570b0-9375-467f-8e38-d4f54f9d303f.png)
+
