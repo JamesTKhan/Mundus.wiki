@@ -32,7 +32,7 @@ Here you can set the ``Seed``, ``Min height`` and ``Max height``.
 
 ![generate_perlin_noise](https://user-images.githubusercontent.com/1684274/167303295-bb9d60f1-5d3f-43cd-b541-288ae7c39df4.png)
 
-If you set these values and click to the ``Generate Perlin noise`` button than it will modify the selected terrain.
+If you set these values and click to the ``Generate Perlin noise`` button then it will modify the selected terrain.
 
 ![generated_perlin_noise](https://user-images.githubusercontent.com/1684274/167303303-d9fc4e2d-b351-4118-9db8-1940e9585b30.png)
 
