@@ -3,3 +3,4 @@
 * [Scene](https://github.com/jpooleycodes/Mundus/wiki/Scene)
 * [Terrain](https://github.com/jpooleycodes/Mundus/wiki/Terrain)
 * [Water](https://github.com/jpooleycodes/Mundus/wiki/Water)
+* [Fog](https://github.com/jpooleycodes/Mundus/wiki/Fog)
