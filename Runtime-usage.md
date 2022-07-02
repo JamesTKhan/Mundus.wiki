@@ -6,7 +6,7 @@ To use this library in your gradle project, add the version number and jitpack r
 allprojects {
     ext {
     	...
-        mundusGdxRuntime = '0.3.0'
+        mundusGdxRuntime = 'v0.3.1'
     }
     repositories {
 	...
