@@ -20,7 +20,7 @@ And add the dependency in your core project:
 ```
 dependencies {
     ...
-    api "com.github.jpooleycodes.mundus:gdx-runtime:$mundusGdxRuntime"
+    api "com.github.jamestkhan.mundus:gdx-runtime:$mundusGdxRuntime"
 }
 ```
 
