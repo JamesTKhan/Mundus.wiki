@@ -9,9 +9,9 @@ To get started you need the following tools
 ### Getting the sources
 If you just want to experiment with the sources all you have to do is clone the repository:
 
-`git clone https://github.com/jpooleycodes/Mundus.git`
+`git clone https://github.com/JamesTKhan/Mundus.git`
 
-If you want to contribute to the project you have to follow this [this guide](https://github.com/jpooleycodes/Mundus/wiki/Contributing).
+If you want to contribute to the project you have to follow this [this guide](https://github.com/JamesTKhan/Mundus/wiki/Contributing).
 
 ### Building from the command line
 Gradle is used as build tool. You should always use the Gradle wrapper, which is included in the project.
