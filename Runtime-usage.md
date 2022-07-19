@@ -7,6 +7,7 @@ allprojects {
     ext {
     	...
         mundusGdxRuntime = 'v0.3.1'
+        gltfVersion = '2.0.0-rc.1' // Only needed if targeting HTML, version should match what Mundus uses 
     }
     repositories {
 	...
@@ -18,9 +19,26 @@ allprojects {
 And add the dependency in your core project:
 
 ```
-dependencies {
+project(":core") {
     ...
-    api "com.github.jamestkhan.mundus:gdx-runtime:$mundusGdxRuntime"
+
+    dependencies {
+        ...
+        api "com.github.jamestkhan.mundus:gdx-runtime:$mundusVersion"
+    }
+}
+
+```
+If you are targeting HTML you will also need the following:
+```
+project(":html") {
+    ...
+    dependencies {
+        ...
+        api "com.github.jamestkhan.mundus:gdx-runtime:$mundusVersion:sources"
+        api "com.github.jamestkhan.mundus:commons:$mundusVersion:sources"
+        api "com.github.mgsx-dev.gdx-gltf:gltf:$gltfVersion:sources"
+    }
 }
 ```
 
