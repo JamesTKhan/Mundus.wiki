@@ -30,7 +30,7 @@ You will find the jar in editor/build/libs/
 #### LibGDX Runtime
 To build the libGDX runtime do this: 
 
-`./gradlew editor:distRuntime`  
+`./gradlew gdx-runtime:build`  
 
 You will find the jar in libgdx-runtime/build/libs
 
