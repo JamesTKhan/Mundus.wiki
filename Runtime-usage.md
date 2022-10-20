@@ -49,8 +49,6 @@ Copy your mundus project into your `core/assets/mundus` directory.
 ```
 public class LibGDXMundusExample extends ApplicationAdapter {
 
-        private ModelBatch batch;
-
         private Mundus mundus;
         private Scene scene;
 
@@ -58,10 +56,8 @@ public class LibGDXMundusExample extends ApplicationAdapter {
 
         @Override
         public void create () {
-                batch = new ModelBatch();
-
                 mundus = new Mundus(Gdx.files.internal("mundus"));
-                scene = mundus.loadScene("Main Scene.mundus", batch);
+                scene = mundus.loadScene("Main Scene.mundus");
 
                 scene.cam.position.set(230, 150, 190);
                 scene.cam.direction.rotate(Vector3.Y, 70);
@@ -86,7 +82,6 @@ public class LibGDXMundusExample extends ApplicationAdapter {
         @Override
         public void dispose () {
                 mundus.dispose();
-                batch.dispose();
         }
 }
 ```
