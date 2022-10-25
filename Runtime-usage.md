@@ -6,7 +6,7 @@ To use this library in your gradle project, add the version number and jitpack r
 allprojects {
     ext {
     	...
-        mundusVersion = 'v0.4.2'
+        mundusVersion = 'v0.4.0'
         gltfVersion = '2.0.0-rc.1' // Only needed if targeting HTML, version should match what Mundus uses 
     }
     repositories {
