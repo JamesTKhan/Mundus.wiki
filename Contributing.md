@@ -1,5 +1,9 @@
 # Mundus Contribution Guide
 
+### What to work on?
+Check out the Issues page for current bugs and feature requests. Issues suitable for first time contributors are normally tagged "Good First Issue".
+You can also see current [milestones](https://github.com/JamesTKhan/Mundus/milestones) for next release to determine what issues are the highest priority.
+ 
 ### Getting started
 1. Fork Mundus on [https://github.com/JamesTKhan/Mundus](https://github.com/JamesTKhan/Mundus)
 2. Clone your fork
