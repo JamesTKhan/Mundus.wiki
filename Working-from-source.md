@@ -42,5 +42,5 @@ Change the view to 'Project'. You should now see 3 modules imported (commons, ed
 With the project imported you can set your default gradle task to editor:run to build and run the project every time you hit the green run button.
 
 ### Eclipse, NetBeans
-These IDEs sould work as well as long as they have Kotlin & Gradle plugins.   
+These IDEs should work as well as long as they have Kotlin & Gradle plugins.   
 But seriously, you should use IDEA.
