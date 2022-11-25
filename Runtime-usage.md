@@ -99,6 +99,9 @@ public class LibGDXMundusExample extends ApplicationAdapter {
                 mundus.getAssetManager().getGdxAssetManager().load("data/mymusic.ogg", Music.class);
 		mundus.getAssetManager().getGdxAssetManager().finishLoading();
 		Music music = mundus.getAssetManager().getGdxAssetManager().get("data/mymusic.ogg");
+                ...
         }
+ 
+        ...
 }
 ```
