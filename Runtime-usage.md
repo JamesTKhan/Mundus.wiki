@@ -85,3 +85,20 @@ public class LibGDXMundusExample extends ApplicationAdapter {
         }
 }
 ```
+
+# Load external asset with asset manager of Mundus
+
+```
+public class LibGDXMundusExample extends ApplicationAdapter {
+
+        private Mundus mundus;
+
+        @Override
+        public void create () {
+                mundus = new Mundus(Gdx.files.internal("mundus"));
+                mundus.getAssetManager().getGdxAssetManager().load("data/mymusic.ogg", Music.class);
+		mundus.getAssetManager().getGdxAssetManager().finishLoading();
+		Music music = mundus.getAssetManager().getGdxAssetManager().get("data/mymusic.ogg");
+        }
+}
+```
