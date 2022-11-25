@@ -105,3 +105,37 @@ public class LibGDXMundusExample extends ApplicationAdapter {
         ...
 }
 ```
+
+# Add model into Mundus scene
+
+```
+public class LibGDXMundusExample extends ApplicationAdapter {
+
+        private Mundus mundus;
+
+        @Override
+        public void create () {
+                mundus = new Mundus(Gdx.files.internal("mundus"));
+
+                // Load external model via asset manager
+		mundus.getAssetManager().getGdxAssetManager().load("external_model.gltf", SceneAsset.class);
+		mundus.getAssetManager().getGdxAssetManager().finishLoading();
+		SceneAsset externalAsset = mundus.getAssetManager().getGdxAssetManager().get("external_model.gltf");
+
+                scene = mundus.loadScene("Main Scene.mundus");
+		
+                scene.cam.position.set(230, 150, 190);
+                scene.cam.direction.rotate(Vector3.Y, 70);
+                scene.cam.direction.rotate(Vector3.Z, -20);
+
+                // Add external object into Mundus scene
+                scene.sceneGraph.addGameObject(new ModelInstance(externalAsset.scene.model), new Vector3(10, 2, 10));
+
+                controller = new FirstPersonCameraController(scene.cam);
+                controller.setVelocity(200f);
+                Gdx.input.setInputProcessor(controller);
+        }
+ 
+        ...
+}
+```
