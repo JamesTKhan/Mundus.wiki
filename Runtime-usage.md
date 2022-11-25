@@ -112,6 +112,8 @@ public class LibGDXMundusExample extends ApplicationAdapter {
 public class LibGDXMundusExample extends ApplicationAdapter {
 
         private Mundus mundus;
+        private Scene scene;
+	private FirstPersonCameraController controller;
 
         @Override
         public void create () {
