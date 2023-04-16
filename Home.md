@@ -1,4 +1,4 @@
-# Welcome to the Mundus wiki!
+### Welcome to the Mundus wiki!
 
 [Home](Home)
 
