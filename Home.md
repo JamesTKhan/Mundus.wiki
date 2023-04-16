@@ -1,7 +1,21 @@
-Welcome to the Mundus wiki!
+# Welcome to the Mundus wiki!
 
-* [Project overview & architecture](https://github.com/jpooleycodes/Mundus/wiki/Project-overview-&-architecture)
-* [Working from source](https://github.com/jpooleycodes/Mundus/wiki/Working-from-source)
-* [Editor usage](https://github.com/jpooleycodes/Mundus/wiki/Editor-usage)
-* [Runtime usage](https://github.com/jpooleycodes/Mundus/wiki/Runtime-usage)
-* [Contributing](https://github.com/jpooleycodes/Mundus/wiki/Contributing)
+[Home](Home)
+
+[Project overview & architecture](Project-overview-&-architecture)
+
+[Working from source](Working-from-source)
+
+[Editor usage](Editor-usage)
+* [Model](Model)
+* [Texture](Texture)
+* [Terrain](terrain)
+* [Water](Water)
+* [Skybox](Skybox)
+* [Fog](Fog)
+
+[Runtime usage](Runtime-usage)
+
+[Contributing](Contributing)
+
+[Issues TODO](Issues-TODO)
