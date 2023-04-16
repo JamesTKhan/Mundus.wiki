@@ -2,7 +2,7 @@
 
 Fog is not only used for a graphical effect, but it is extremely useful for performance.  Fog allows you set set a smaller camera far plane distance, which reduces the amount of work the GPU needs to do to draw your scene, by culling far away objects.
 
-The reason you can set a smaller camera far plane distance is that the fog obscures this cut of distance.
+The reason you can set a smaller camera far plane distance is that the fog obscures this cut off distance.
 
 ### Where do I set/modify the Fog settings?
 
