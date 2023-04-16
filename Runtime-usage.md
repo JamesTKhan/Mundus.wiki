@@ -2,7 +2,7 @@
 
 To use this library in your gradle project, add the version number and jitpack repository information to your root `build.gradle` file:
 
-```
+```gradle
 allprojects {
     ext {
     	...
@@ -18,7 +18,7 @@ allprojects {
 
 And add the dependency in your core project:
 
-```
+```gradle
 project(":core") {
     ...
 
@@ -30,7 +30,7 @@ project(":core") {
 
 ```
 If you are targeting HTML you will also need the following:
-```
+```gradle
 project(":html") {
     ...
     dependencies {
@@ -46,7 +46,7 @@ project(":html") {
 
 Copy your mundus project into your `core/assets/mundus` directory.
 
-```
+```java
 public class LibGDXMundusExample extends ApplicationAdapter {
 
         private Mundus mundus;
@@ -88,7 +88,7 @@ public class LibGDXMundusExample extends ApplicationAdapter {
 
 # Load external asset with asset manager of Mundus
 
-```
+```java
 public class LibGDXMundusExample extends ApplicationAdapter {
 
         private Mundus mundus;
@@ -108,7 +108,7 @@ public class LibGDXMundusExample extends ApplicationAdapter {
 
 # Add model into Mundus scene
 
-```
+```java
 public class LibGDXMundusExample extends ApplicationAdapter {
 
         private Mundus mundus;
