@@ -16,7 +16,7 @@
 
 [Runtime usage](Runtime-usage)
 
-**Developer Notes**
+[Developer Notes](Developer-Notes)
 * [Contributing](Contributing)
 * [Steps to add a new Component](Steps-to-add-a-new-Component)
 
