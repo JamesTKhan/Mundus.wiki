@@ -11,4 +11,4 @@ Components allow you add additional data or functionality to a GameObject. See e
 
 - Add your DTO class to `https://github.com/JamesTKhan/Mundus/blob/master/commons/src/main/commons.gwt.xml` for GWT
 
-- Test your component. Make sure the component data persists and that GWT is working.
+- Test your component. Make sure the component data persists when closing and reopening the editor. Make sure the component data loads when in the runtime, and that GWT is working.
