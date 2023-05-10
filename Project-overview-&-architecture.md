@@ -10,10 +10,10 @@ Required JDK version: 8
 
 #### `libgdx-runtime` module
 The libgdx-runtime module contains the libGDX runtime. The runtime is responsible for loading and rendering the assets, exported by the editor.   
-Required JDK version: 6
+Required JDK version: 7
 
 #### `commons` module
 The commons module contains code, that is used both by the editor and the runtime.    
-Required JDK version: 6
+Required JDK version: 7
 
 ## Architecture
