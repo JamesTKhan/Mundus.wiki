@@ -1,4 +1,4 @@
-Components allow you add additional data or functionality to a GameObject. See existing components [here](https://github.com/JamesTKhan/Mundus/tree/master/commons/src/main/com/mbrlabs/mundus/commons/scene3d/components). Adding a new Component for GameObjects requires multiple steps:
+Components allow you add additional data or functionality to a GameObject. See existing components [here](https://github.com/JamesTKhan/Mundus/tree/master/commons/src/main/com/mbrlabs/mundus/commons/scene3d/components). Developing a new Component for GameObjects requires multiple steps:
 
 - Create your new Component class in the `com.mbrlabs.mundus.commons.scene3d.components` package.
 - In your new Component class you could implement `Component` interface but there is an `AbstractComponent` you can extend from for convenience. If your component is designed to be rendered (contains a `ModelInstance`) then consider extending from `CullableComponent` so that it can be culled for performance.
