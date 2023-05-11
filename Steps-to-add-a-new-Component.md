@@ -1,7 +1,8 @@
 Components allow you add additional data or functionality to a GameObject. See existing components [here](https://github.com/JamesTKhan/Mundus/tree/master/commons/src/main/com/mbrlabs/mundus/commons/scene3d/components). Developing a new Component for GameObjects requires multiple steps:
 
+- Add your new component's value into enum in `Component` class.
 - Create your new Component class in the `com.mbrlabs.mundus.commons.scene3d.components` package.
-- In your new Component class you could implement `Component` interface but there is an `AbstractComponent` you can extend from for convenience. If your component is designed to be rendered (contains a `ModelInstance`) then consider extending from `CullableComponent` so that it can be culled for performance.
+- In your new Component class you could implement `Component` interface but there is an `AbstractComponent` you can extend from for convenience. If your component is designed to be rendered (contains a `ModelInstance`) then consider extending from `CullableComponent` so that it can be culled for performance. Use your enum value in `type` field.
 
 - Update `GameObjectInspector.kt` to include your `Component` class in the Inspector Widget (right pane). You can create a new Widget class for your component which displays any relevant fields for your component and allows users to alter the data within it. 
 
