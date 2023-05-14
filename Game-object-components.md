@@ -13,3 +13,8 @@ If you click to this button then you can select the component type in the dropdo
 ![image](https://github.com/JamesTKhan/Mundus/assets/1684274/c2f514d3-2df1-448b-b51d-1dc97c2455bb)
 
 After you added the component you will se it in the Inspector.
+
+### Components
+
+- Light
+- Custom properties
