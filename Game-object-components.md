@@ -16,5 +16,5 @@ After you added the component you will se it in the Inspector.
 
 ### Components
 
-- Light
-- Custom properties
+- [Light](Light-component)
+- [Custom properties](Custom-properties-component)
