@@ -14,8 +14,8 @@
 * [Skybox](Skybox)
 * [Fog](Fog)
 * [Game object components](Game-object-components)
-  * Light
-  * Custom properties
+  * [Light](Light-component)
+  * [Custom properties](Custom-properties-component)
 
 [Runtime usage](Runtime-usage)
 
