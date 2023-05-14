@@ -13,6 +13,7 @@
 * [Water](Water)
 * [Skybox](Skybox)
 * [Fog](Fog)
+* [Game object components](Game-object-components)
 
 [Runtime usage](Runtime-usage)
 
