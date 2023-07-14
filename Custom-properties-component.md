@@ -2,8 +2,6 @@
 
 Here you can store key-value pairs what you can get in runtime.
 
-**This component will be in the version 0.5.0 and available on master branch.**
-
 ### Usage in Editor
 
 You should [select](Game-object-components) `CUSTOM_PROPERTIES` value in dropdown and click to `Add component` button.
