@@ -1,4 +1,4 @@
-Below is an extended `btMotionState` class for Mundus `GameObjects`.  The bullet physics engine will then update the location and rotation of your GameObjects automatically.
+Below is an extended `btMotionState` class for Mundus `GameObjects`.  The bullet physics engine will update the location and rotation of your GameObjects automatically. TODO: Maybe a good idea to add a bullet example in the example project.
 
 ```java
 
