@@ -141,3 +141,23 @@ public class LibGDXMundusExample extends ApplicationAdapter {
         ...
 }
 ```
+
+# Rendering Mundus into a Framebuffer for post-processing
+
+```java
+scene.sceneGraph.update();
+
+// We don't want to render these to the post-process FBO
+scene.renderWaterFBOs();
+scene.renderShadowMap();
+
+// Capture Mundus scene in Framebuffer
+fbo.begin();
+ScreenUtils.clear(Color.CLEAR, true);
+scene.renderScene(Gdx.graphics.getDeltaTime());
+fbo.end();
+
+spriteBatch.begin();
+spriteBatch.draw(fbo.getColorBufferTexture(), 0, 0, Gdx.graphics.getWidth(), Gdx.graphics.getHeight(), 0, 0, 1, 1);
+spriteBatch.end();
+```
