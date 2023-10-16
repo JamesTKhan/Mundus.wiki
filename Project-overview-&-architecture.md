@@ -20,7 +20,7 @@ Required JDK version: 7
 
 Mundus has been used in many projects using JDK 8 for target and source compatibility with no issues.
 
-Running Mundus on JDK 9 or newer results in an error due to reflection (TaggedFieldSerializer) used by Kryo for serialization. For now, the workaround to resolve this is to set `--add-opens=java.base/java.lang=ALL-UNNAMED` in your JVM arguments if using a newer JDK (will be resoled in 0.6.0).
+Running Mundus on JDK 9 or newer results in an error due to reflection (TaggedFieldSerializer) used by Kryo for serialization. For now, the workaround to resolve this is to set `--add-opens=java.base/java.lang=ALL-UNNAMED` in your JVM arguments if using a newer JDK (will be resolved in 0.6.0).
 
 See https://github.com/EsotericSoftware/kryo/issues/885
 
