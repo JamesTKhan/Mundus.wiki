@@ -16,6 +16,7 @@
 * [Game object components](Game-object-components)
   * [Light](Light-component)
   * [Custom properties](Custom-properties-component)
+* [Plugins](Editor-plugins)
 
 [Runtime usage](Runtime-usage)
 * [jBullet Physics](Mundus-jBullet-btMotionState)
