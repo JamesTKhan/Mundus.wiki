@@ -32,3 +32,35 @@ And if you click in to the menu button then you can see your plugin's menu.
 
 If you want change your plugin's name or change your built jar file name [here you can find more information](https://github.com/Dgzt/mundus-editor-plugin-template?tab=readme-ov-file#needs-to-be-changed).
 
+### Plugin settings
+
+#### Extensions
+
+In your plugin you can use extension interfaces to expand Mundus Editor functionality:
+
+Extension interfaces:
+- **MenuExtension**:
+  - `String getMenuName()`: Here can set the name for plugin's menu item in Plugins menu
+  - `void setupRootDialogWidget(RootWidget)`: Here can setup the plugin's widget.
+- **TerrainSceneExtension**:
+  - `void sceneLoaded(Array<TerrainComponent>)`: Here can get the loaded terrain components at scene loaded.
+- **TerrainHoverExtension**:
+  - `void hover(TerrainComponent, Vector3)`: Here can get the mouse hover position on the terrain.
+- **StatusBarExtension**:
+  - `void createStatusBarLabel(LabelWidget)`: Here can create label on statusbar and can set it's label text.
+- **RenderExtension**:
+  - `RenderableProvider getRenderableProvider()`: Here can pass renderable provider to render it on the scene
+- **EventExtension**:
+  - `void manageEvents(PluginEventManager)`: Here can subscribe to editor's events. See events below.
+- **DisposeExtension**:
+  - `void dispose()`: This method calls in when the Editor disposes its resources.
+
+#### Editor events
+
+You can subscribe for Editor events.
+
+Subscribable editor events:
+- **GameObjectModifiedEvent** : If a game object has modified
+- **TerrainAddedEvent**: If a terrain has added
+- **TerrainRemovedEvent**: If a terrain has removed
+- **TerrainVerticesChangedEvent**: If the user has changed terrain's shape
