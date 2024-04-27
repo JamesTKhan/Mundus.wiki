@@ -64,3 +64,12 @@ Subscribable editor events:
 - **TerrainAddedEvent**: If a terrain has added
 - **TerrainRemovedEvent**: If a terrain has removed
 - **TerrainVerticesChangedEvent**: If the user has changed terrain's shape
+
+### Example plugins:
+
+#### Helper lines plugin
+
+![image](https://github.com/JamesTKhan/Mundus/assets/1684274/a9c6aa6d-7547-4352-99a8-fcd92e777d61)
+
+Link:
+[https://github.com/Dgzt/mundus-helper-lines-plugin](https://github.com/Dgzt/mundus-helper-lines-plugin)
