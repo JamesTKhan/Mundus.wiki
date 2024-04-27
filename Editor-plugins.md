@@ -28,3 +28,7 @@ And if you click in to the menu button then you can see your plugin's menu.
 
 ![image](https://github.com/JamesTKhan/Mundus/assets/1684274/28a2a882-7032-447c-9ee2-08f09d77151c)
 
+### Plugin customize
+
+If you want change your plugin's name or change your built jar file name [here you can find more information](https://github.com/Dgzt/mundus-editor-plugin-template?tab=readme-ov-file#needs-to-be-changed).
+
