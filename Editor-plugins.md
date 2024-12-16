@@ -50,8 +50,16 @@ Extension interfaces:
   - `void createStatusBarLabel(LabelWidget)`: Here can create label on statusbar and can set it's label text.
 - **RenderExtension**:
   - `RenderableProvider getRenderableProvider()`: Here can pass renderable provider to render it on the scene
+- **CustomShaderRenderExtension**:
+  - `void render(Camera camera)`: Here can render model with custom shader.
 - **EventExtension**:
   - `void manageEvents(PluginEventManager)`: Here can subscribe to editor's events. See events below.
+- **ComponentExtension**:
+  - `Component.Type getComponentType()`: Returns with the component type what the plugin use.
+  - `String getComponentName()`: Returns with the component name.
+  - `Component createComponent(GameObject gameObject)`: Creates custom component for given game object.
+  - `void setupComponentInspectorWidget(Component, RootWidget)`: Setups widget for custom component for Inspector.
+  - `CustomComponentConverter getConverter()`: Returns with converter for load and save properties for custom component.
 - **DisposeExtension**:
   - `void dispose()`: This method calls in when the Editor disposes its resources.
 
