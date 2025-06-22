@@ -82,3 +82,9 @@ Subscribable editor events:
 Link:
 [https://github.com/Dgzt/mundus-ode4j-plugin](https://github.com/Dgzt/mundus-ode4j-plugin)
 
+#### Recast NavMesh plugin
+
+![image](https://github.com/user-attachments/assets/b97f1942-c939-4418-86ea-abe5cf6103cc)
+
+Link:
+[https://github.com/Dgzt/mundus-recast-plugin](https://github.com/Dgzt/mundus-recast-plugin)
