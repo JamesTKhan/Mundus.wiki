@@ -75,9 +75,10 @@ Subscribable editor events:
 
 ### Example plugins:
 
-#### Helper lines plugin
+#### ODE4J Physics plugin
 
-![image](https://github.com/JamesTKhan/Mundus/assets/1684274/a9c6aa6d-7547-4352-99a8-fcd92e777d61)
+![image](https://github.com/user-attachments/assets/93731238-b07c-453c-872a-9d851338f961)
 
 Link:
-[https://github.com/Dgzt/mundus-helper-lines-plugin](https://github.com/Dgzt/mundus-helper-lines-plugin)
+[https://github.com/Dgzt/mundus-ode4j-plugin](https://github.com/Dgzt/mundus-ode4j-plugin)
+
